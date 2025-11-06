@@ -1,0 +1,18 @@
+{
+    "allergies":[
+   
+    "Dairy",
+    "Snacks",
+    "Beverages",
+    
+    "Biscuits & Cookies",
+   
+    "Cereals",
+    "Bakery",
+    "Frozen Foods",
+    "Instant Foods"
+    ],
+    "dietaryPreferences":[
+        "Vegetarian","Non-Vegetarian","Vegan"
+    ]
+}
